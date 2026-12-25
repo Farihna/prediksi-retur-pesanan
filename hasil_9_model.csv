@@ -1,0 +1,10 @@
+Skenario,Model,Accuracy,Precision,Recall,F1-score
+Direct,Logistic Regression,0.8984,0.8581,0.7112,0.7778
+Preprocessing,Logistic Regression,0.8139,0.5949,0.8017,0.683
+Tuning,Logistic Regression,0.8215,0.608,0.8048,0.6927
+Direct,Random Forest,0.9664,0.9523,0.9112,0.9313
+Preprocessing,Random Forest,0.8523,0.8224,0.5219,0.6386
+Tuning,Random Forest,0.8476,0.6744,0.7547,0.7123
+Direct,Voting (LR+KNN+DT),0.9296,0.9359,0.7712,0.8456
+Preprocessing,Voting (LR+KNN+DT),0.8223,0.6481,0.6326,0.6403
+Tuning,Voting (LR+KNN+DT),0.8494,0.6866,0.7317,0.7084
